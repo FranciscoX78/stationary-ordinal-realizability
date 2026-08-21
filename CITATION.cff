@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this computational material, please cite the associated manuscript."
+title: "Supplementary computational material for Real-Valued Realizability of Stationary Ordinal Laws"
+type: software
+authors:
+  - family-names: Redelico
+    given-names: Francisco O.
+repository-code: "https://github.com/FranciscoX78/stationary-ordinal-realizability"

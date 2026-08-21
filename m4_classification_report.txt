@@ -1,0 +1,30 @@
+EXACT CLASSIFICATION FOR m=4
+====================================
+
+All labeled simple cycles of Ov(4): 160
+Numerically realizable extreme laws: 30
+Non-realizable extreme laws: 130
+Symmetry classes among realizable laws: 9
+
+By cycle length:
+length | total | realizable | non-realizable
+     1 |     2 |          0 |              2
+     2 |     6 |          0 |              6
+     3 |    26 |          0 |             26
+     4 |    20 |          4 |             16
+     5 |    34 |          6 |             28
+     6 |    72 |         20 |             52
+
+Independent verification:
+Method A (overlap cycles + comparison acyclicity) and Method B (circular words + distinct cyclic triple patterns) agree exactly.
+
+Nine symmetry-class representatives:
+1. period 4, orbit size 2, word 1243: 1243 -> 2431 -> 4312 -> 3124
+2. period 4, orbit size 2, word 1324: 1324 -> 3241 -> 2413 -> 4132
+3. period 5, orbit size 4, word 12435: 1243 -> 1324 -> 3241 -> 3412 -> 4123
+4. period 5, orbit size 2, word 15234: 1423 -> 4123 -> 2341 -> 2314 -> 3142
+5. period 6, orbit size 4, word 125463: 1243 -> 1324 -> 3241 -> 3421 -> 4312 -> 3124
+6. period 6, orbit size 4, word 125436: 1243 -> 1432 -> 3214 -> 3241 -> 3412 -> 4123
+7. period 6, orbit size 4, word 126435: 1243 -> 1432 -> 4213 -> 3241 -> 3412 -> 3124
+8. period 6, orbit size 4, word 135426: 1243 -> 2431 -> 3214 -> 3241 -> 2413 -> 4123
+9. period 6, orbit size 4, word 136425: 1243 -> 2431 -> 4213 -> 3241 -> 2413 -> 3124
